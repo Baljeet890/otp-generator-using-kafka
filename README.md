@@ -6,7 +6,7 @@ This project is a demonstration of generating and sending OTPs using **Apache Ka
 
 ---
 
-## 🧱 Technologies Used
+##  Technologies Used
 
 - Java 17+
 - Spring Boot
